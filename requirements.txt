@@ -1,0 +1,17 @@
+# Core (required)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+httpx>=0.27
+numpy>=1.26
+python-dotenv>=1.0
+faster-whisper>=1.0
+
+# Voice (CPU)
+kokoro>=0.9
+soundfile
+
+# Optional: Sesame CSM-1B voice, NVIDIA GPU with ~8GB+ VRAM (set TTS_BACKEND=csm)
+# torch  transformers>=4.52  soundfile
+
+# Optional: neural emotion-from-voice (set VOICE_EMOTION=1)
+# funasr modelscope

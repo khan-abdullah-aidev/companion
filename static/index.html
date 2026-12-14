@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Companion</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="orb"></canvas>
+
+<div id="caption" aria-live="polite"><div id="heard"></div><div id="said"></div></div>
+
+<div id="controls">
+  <button id="btn-mic" title="Microphone (M)" aria-pressed="true">mic</button>
+  <button id="btn-cam" title="Camera (C)" aria-pressed="true">cam</button>
+  <button id="btn-type" title="Type instead (T)">type</button>
+</div>
+<form id="typebox" hidden><input id="typed" autocomplete="off" placeholder="Say something…"></form>
+<div id="status"></div>
+
+<div id="wake">
+  <button id="btn-wake">Wake <span id="wake-name">your companion</span></button>
+  <p>Uses your microphone and camera. Everything except the words you say stays on this computer.</p>
+</div>
+
+<video id="cam" playsinline muted hidden></video>
+<script type="module" src="app.js"></script>
+</body>
+</html>
